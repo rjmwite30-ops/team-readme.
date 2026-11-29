@@ -1,7 +1,7 @@
 # RJ and Daren's Team
 
 ## About
-This repository is for our branching and merge conflict activity.
+We are students from Section Potassium, taught by Sir Kyle.
 
 ## Members
 | Name | Role | GitHub Username |
