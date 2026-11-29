@@ -1,7 +1,7 @@
 # RJ and Daren's Team
 
 ## About
-This repository is for our branching and merge conflict activity.
+We are Grade 9 Pisay students.
 
 ## Members
 | Name | Role | GitHub Username |
