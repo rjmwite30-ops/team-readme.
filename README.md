@@ -1,5 +1,13 @@
 # RJ and Daren's Team
+
 ## About
 This repository is for our branching and merge conflict activity.
+
+## Members
+| Name | Role | GitHub Username |
+|---|---|---|
+| Rhys Juver M. Wite | Student A | [rjmwite30-ops](https://github.com/rjmwite30-ops) |
+| Daren Abayomi P. Carolino | Student B | [DarenCarolino](https://github.com/DarenCarolino) |
+
 ## Contact
 Ask us questions through the Issues tab.
