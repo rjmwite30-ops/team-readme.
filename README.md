@@ -1,7 +1,7 @@
 # RJ and Daren's Team
 
 ## About
-We are students from Section Potassium, taught by Sir Kyle.
+We are Pisay students from Grade 9 Potassium, taught by Sir Kyle.
 
 ## Members
 | Name | Role | GitHub Username |
